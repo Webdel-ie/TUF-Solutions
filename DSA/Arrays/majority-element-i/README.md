@@ -1,4 +1,4 @@
-# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=planly&planly_plan=placement-prep&planly_task_id=24891684&planly_day_id=3110101&planly_session_id=204981&subject=array)
+# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45)
 
 ![Difficulty: Unspecified](https://img.shields.io/badge/Difficulty-Unspecified-6b7280?style=for-the-badge)
 
